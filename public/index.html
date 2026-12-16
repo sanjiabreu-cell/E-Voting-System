@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UEP E-Voting System</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">UEP</div><div><b>UEP E-Voting</b><small>University of Eastern Philippines</small></div></div>
+    <div class="side-user" id="sideUser"><div class="avatar">U</div><div><b>Welcome</b><small>Choose a role to continue</small></div></div>
+    <nav id="nav"></nav>
+    <div class="side-bottom"><span class="live-dot"></span> Local demo environment</div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="menu-btn" onclick="toggleSidebar()">☰</button><div><small>UNIVERSITY ELECTION PORTAL</small><h2 id="pageTitle">Welcome</h2></div><div class="top-actions"><span class="status-pill" id="topStatus">● DEMO</span><button class="btn ghost small" onclick="logout()" id="logoutBtn" hidden>Log out</button></div></header>
+    <section id="view" class="view"></section>
+    <footer>UEP E-Voting System · SIA 101 Mini-Capstone Phase 1 · Demonstration prototype</footer>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>
